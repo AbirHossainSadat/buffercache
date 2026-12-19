@@ -1,0 +1,22 @@
+# Build outputs
+*.o
+*.a
+*.exe
+*.tar.gz
+/buffer_cache
+
+# Autotools generated files
+.deps/
+autom4te.cache/
+aclocal.m4
+config.log
+config.status
+configure
+depcomp
+install-sh
+missing
+Makefile
+Makefile.in
+
+# Report PDF (keep outside code repo)
+CSE325_Group2_Makefile_Automation_Report.pdf
